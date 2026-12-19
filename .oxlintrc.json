@@ -1,0 +1,27 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "import", "promise"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "pedantic": "error",
+    "perf": "error"
+  },
+  "rules": {
+    "curly": "error",
+    "no-console": "error",
+    "no-implicit-coercion": "error",
+    "prefer-const": "error",
+    "import/no-cycle": "error",
+    "typescript/consistent-type-imports": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/no-unnecessary-condition": "error",
+    "typescript/prefer-optional-chain": "error",
+    "typescript/prefer-readonly-parameter-types": [
+      "error",
+      { "allow": [{ "from": "lib", "name": ["Document", "Element", "HTMLElement"] }] }
+    ]
+  },
+  "ignorePatterns": ["dist/**"]
+}

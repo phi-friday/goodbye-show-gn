@@ -1,0 +1,4 @@
+telemetry = false
+
+[test]
+concurrentTestGlob = "**/*.test.ts"
